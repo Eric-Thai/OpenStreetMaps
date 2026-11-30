@@ -12,3 +12,6 @@ For this project, we've only considered data involving the campus of UIC but you
 # Example Route
 <img width="478" height="135" alt="Screenshot 2026-11-27 134121" src="https://github.com/user-attachments/assets/d4fa5037-c550-4c11-b4e1-ff6e2306fb72" />
 <img width="833" height="377" alt="Screenshot 2026-11-27 134114" src="https://github.com/user-attachments/assets/cab06b41-46ff-438a-afe3-6ff08ec8e22d" />
+
+# Video Usage Example
+[OSM Introduction](https://youtu.be/ZEmzrxqZ6ts)
